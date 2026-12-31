@@ -25,4 +25,4 @@ El cuaderno dibuja el ejemplo como árbol y como conjuntos.
 ## Cómo ejecutar
 Abre `arbol_bisector.ipynb` en Google Colab y ejecuta las celdas en orden.
 ## Dibujo del árbol
-![Árbol bisector](descarga(3).png)
+![Árbol bisector](descarga (3).png)
