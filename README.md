@@ -1,5 +1,4 @@
-# arbol-bisector
-Árbol bisector: inserción y búsqueda por rango y k-NN
+
 # Árbol bisector
 
 Implementación desde cero en Python de un árbol bisector (Bisector Tree)
